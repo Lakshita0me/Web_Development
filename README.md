@@ -1,4 +1,5 @@
 # Workspace Entry Form
+ [**Preview**](https://lakshita0me.github.io/Web_Development/index.html)
 
 ## 📌 Project Overview
 This project is a simple **Workspace Entry Form** created using HTML. It allows users to enter their personal details before entering a workspace.
@@ -29,9 +30,6 @@ Workspace-Entry-Form/
 ├── index.html
 └── README.md
 ```
-
-## Run
-[Preview](https://github.com/Lakshita0me.github.io/Web_Development/index.html)
 
 ## 🎯 Objective
 The main objective of this project is to understand and practice HTML form elements, input types, labels, radio buttons, dropdown lists, and basic webpage structure.
