@@ -31,7 +31,7 @@ Workspace-Entry-Form/
 ```
 
 ## Run
-[Preview](https://github.com/Lakshita0me/Web_Development/index.html)
+[Preview](https://github.com/Lakshita0me.github.io/Web_Development/index.html)
 
 ## 🎯 Objective
 The main objective of this project is to understand and practice HTML form elements, input types, labels, radio buttons, dropdown lists, and basic webpage structure.
