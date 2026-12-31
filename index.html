@@ -1,54 +1,732 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HITECH COMPUTER AND PERIPHERALS</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+<!-- <link rel="stylesheet" href="style.css">  -->
+ <style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background:white;
+    color: #111;
+
+
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 4%;
+    border-bottom: 1px solid #eee;
+    gap: 20px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo h1 {
+    font-size: 37px;
+    font-style: italic;
+    font-weight: 900;
+    color:rgba(99, 0, 1,1 );
+
+}
+.logo h1:hover{
+    border:1px solid black ;
+    border-radius: 30px;
+    background-image:url("") ;
+}
+
+.logo p {
+    font-size: 16px;
+    font-weight: bold;
+    border-left: 2px solid #111;
+    padding-left: 15px;
+}
+
+nav {
+    display: flex;
+    gap: 28px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #111;
+    font-weight: bold;
+}
+
+nav a:hover {
+    border-bottom: 2px solid black;
+    transform: skew(20deg);
+}
+
+.search {
+    padding: 12px;
+    border-radius: 25px;
+    border: 1px solid #ddd;
+    width: 170px;
+}
+
+.cart {
+    background: black;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 25px;
+    border: none;
+}
+.cart:hover{
+    transform:scale(1.2) ;
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 430px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 45px 4%;
+    background: linear-gradient(110deg,#fff 60%,#ededf2);
+    gap: 25px;
+}
+
+.hero-content {
+    max-width: 550px;
+}
+
+
+.hero-content small {
+    font-size: 17px;
+    font-weight: bold;
+    letter-spacing: 2px;
+     color:brown ;
+}
+
+
+.hero h2 {
+    font-size: clamp(38px, 5vw, 65px);
+    line-height: 1.05;
+    margin: 18px 0;
+}
+
+.hero h3 {
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.5;
+    color: #444;
+}
+
+.hero img {
+    width: 48%;
+    max-height: 340px;
+    object-fit: contain;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    margin: 22px 10px 0 0;
+    font-weight: bold;
+}
+
+.black-btn {
+    background: black;
+    color: white;
+}
+.black-btn:hover{
+    transform: scale(1.2);
+}
+.white-btn:hover{
+    transform: scale(1.2);
+}
+
+.white-btn {
+    border: 2px solid black;
+    color: black;
+}
+
+/* SERVICES */
+
+.services {
+    display:grid;
+    grid-template-columns: repeat(5, 1fr);
+    margin: 15px 2%;
+    background: #f4f4f6;
+    border-radius: 20px;
+    padding: 22px 0;
+}
+
+.service {
+    text-align: center;
+    border-right: 1px solid #aaa;
+    padding: 10px;
+}
+.service:hover{
+    transform: translateY(-5px);
+}
+
+.service:last-child {
+    border: none;
+}
+
+.service .symbol {
+    font-size: 35px;
+    margin-bottom: 8px;
+}
+
+/* PRODUCTS */
+
+.products {
+    padding: 35px 2%;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.section-heading h2 {
+    font-size: 35px;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 15px;
+}
+
+.product {
+    background: #f4f4f6;
+    border-radius: 15px;
+    padding: 15px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.product:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px #ddd;
+}
+
+.product img {
+    width: 100%;
+    height: 140px;
+    object-fit: contain;
+}
+
+.product h3 {
+    margin-top: 12px;
+    font-size: 17px;
+}
+
+/* CONTACT */
+
+
+/* ==============================
+   HITECH CONTACT US SECTION
+============================== */
+
+.contact {
+    width: 100%;
+    min-height: 100%;
+    border:none;
+    display: flex;
+    justify-content: space-evenly;
+
+}
+    
+    /* CONTACT HEADING */
+    
+    .contact h2 {
+        font-size: 36px;
+        font-weight: 700;
+        color: #17172f;
+    margin-bottom: 10px;
+}
+
+
+
+
+
+.contact-card {
+    width: 100%;
+    /* max-width: 600px; */
+    
+    margin: 25px auto 0;
+    padding: 25px 30px;
+
+    background:white;
+    
+    border-top: 1px solid #e1e1e8;
+
+    
+    /* box-shadow:
+    0 10px 25px rgba(0, 0, 0, 0.05); */
+
+    transition: box-shadow 0.3s ease;
+}
+
+
+
+/* CARD HEADING */
+
+.contact-card h3 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #17172f;
+    /* text-align: cent; */
+    margin-bottom: 8px;
+}
+
+/* CONTACT INFORMATION */
+#copyic{
+    /* border:none ; */
+    border-width:0px ;
+    background-color: white ;
+    
+}
+#copyic:hover{
+   transform: translatey(-4px) ;
+    
+}
+
+
+.contact-card p:hover {
+    color: black;
+    font-weight: 650;
+} 
+
+.contact-card p {
+    color: #666879;
+    font-size: 14px;
+    line-height: 1.9;
+    margin: 0;
+}
+
+/* BUTTON CONTAINER */
+.contact-buttons {
+    display: flex;
+    /* justify-content: center; */
+    /* align-items: center; */
+    /* flex-wrap: wrap; */
+
+    gap: 10px;
+    margin-top: 15px;
+}
+
+/* COMMON BUTTON STYLE */
+
+.contact-buttons a {
+    display: inline-block;
+
+    padding: 12px 20px;
+
+    border-radius: 30px;
+    text-decoration: none;
+
+    font-size: 14px;
+    font-weight: 500;
+
+    transition: all 0.3s ease;
+}
+
+/* CALL BUTTON */
+
+.call-btn {
+    background: #3939e8;
+    color: white;
+    border: 1px solid #3939e8;
+}
+
+.call-btn:hover {
+    background: #2525b9;
+    transform: translateY(-3px);
+}
+
+/* WHATSAPP BUTTON */
+
+.whatsapp-btn { 
+    background: #3939e8;
+    color: white;
+    border: 1px solid #3939e8;
+}
+
+.whatsapp-btn:hover {
+background: #2525b9;
+    transform: translateY(-3px);
+}
+
+/* EMAIL BUTTON */
+
+.email-btn {
+    background: #3939e8;
+    color: white;
+    border: 1px solid #3939e8;
+}
+
+.email-btn:hover {
+background: #2525b9;
+    transform: translateY(-3px);
+}
+
+/* GOOGLE MAP BUTTON */
+
+.map-btn {
+    display: inline-block;
+
+    margin-top: 12px;
+    padding: 8px 15px;
+
+    border: 1px solid #17172f;
+    border-radius: 25px;
+
+    text-decoration: none;
+    color: #17172f;
+
+    font-size: 12px;
+
+    transition: all 0.3s ease;
+}
+
+.map-btn:hover {
+    background: #17172f;
+    color: white;
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+============================== */
+
+@media screen and (max-width: 768px) {
+
+    .htc-contact {
+        padding: 50px 15px;
+    }
+
+    .htc-contact h2 {
+        font-size: 32px;
+    }
+
+    .contact-card {
+        max-width: 100%;
+        padding: 25px 15px;
+    }
+
+}
+
+@media screen and (max-width: 480px) {
+
+    .htc-contact h2 {
+        font-size: 28px;
+    }
+
+    .contact-card p {
+        font-size: 13px;
+    }
+
+    .contact-buttons {
+        gap: 8px;
+    }
+
+    .contact-buttons a {
+        padding: 10px 15px;
+        font-size: 13px;
+    }
+
+}
+
+
+footer {
+    padding: 25px;
+    text-align: center;
+    background: #eee;
+}
+
+@media(max-width:900px) {
+    nav {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media(max-width:600px) {
+    header {
+        flex-direction: column;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero img {
+        width: 100%;
+    }
+
+    .services {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+
+ </style>
+
 </head>
+
 <body>
-    <p>This is a form for <B>Entering into Workspace</B></p><hr>
-    <main> <pre>
-        <form action="">
-            Name:  <input Type="Text" placeholder="Enter Name Here"> <br>
 
-            DOB:  <input Type="Text" placeholder="dd/mm/yyyy"> <br>
+<!-- HEADER -->
 
-            Valid Id:  <input Type="Text" placeholder="Adhaar,Pan,Voter id,etc"> <br>
+<header>
+    <div class="logo">
+        <h1>HTC</h1>
+        <p>HI-TECH COMPUTER<br>AND PERIPHERALS</p>
+    </div>
 
-            Valid Id no:  <input Type="Password" placeholder="XXXX XXXX XXXX"> <br>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#products">Products</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+    </nav>
 
-            Gender:
+    <input class="search" type="search"
+           placeholder="Search products...">
 
-            <label for="kuli">Male:<input Type="Radio" value="male" name="group1" id="kuli"></label>     <label for="lauki">Female:<input Type="Radio" value="female" name="group1" id="lauki"></label>    <label for="luly">Other:<input Type="Radio" value="other" name="group1" id="luly"></label>
+    <button class="cart">🛒 Cart (0)</button>
+</header>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+    
+    <div class="hero-content">
+        <small>WELCOME TO HI-TECH</small>
+        
+        <h2>Hi-tech Computer<br>and Peripherals</h2>
+        
+        <h3>Buy • Repair • Upgrade</h3>
+        
+        <p>
+            Your one-stop destination for computers,
+            accessories and reliable tech solutions.
+        </p>
+        
+        <a href="#products" class="btn black-btn">
+            Explore Products →
+        </a>
+        
+        <a href="#services" class="btn white-btn">
+            Our Services
+        </a>
+    </div>
+    
+    <!-- <img
+    src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?w=900"
+    alt="Computer setup"> -->
+    
+</section>
 
 
-            City:
 
-            <select>
-                <option value="Jaipur">Jaipur</option>
-                <option value="Ajmer">Ajmer</option>
-                <option value="Raipur">Raipur</option>
-                <option value="Udaipur">Udaipur</option>
-                <option value="Dholakpur">Dholakpur</option>
-                <option value="Bhondupur">Bhondupur</option>
-                <option value="Ghonchupur">Ghonchupur</option>
-                <option value="Pagalpur">Pagalpur</option>
+<!-- SERVICES -->
+
+<section class="services" id="services">
+
+    <div class="service">
+        <div class="symbol"><i class="fa-solid fa-laptop"></i></div>
+        <h3>Computer Sales</h3>
+    </div>
+
+    <div class="service">
+        <div class="symbol"><i class="fa-solid fa-screwdriver"></i></div>
+        <h3>Repair Services</h3>
+    </div>
+
+    <div class="service">
+        <div class="symbol"><i class="fa-solid fa-print"></i></div>
+        <h3>Peripherals</h3>
+    </div>
+
+    <div class="service">
+        <div class="symbol"><i class="fa-solid fa-headphones"></i></div>
+        <h3>Accessories</h3>
+    </div>
+
+    <div class="service">
+        <div class="symbol"><i class="fa-solid fa-square-phone"></i></div>
+        <h3>Tech Support</h3>
+    </div>
+
+</section>
+<!-- PRODUCTS -->
+
+<section class="products" id="products">
+
+    <div class="section-heading">
+        <h2>Our Products</h2>
+        <a href="#contact">View All →</a>
+    </div>
+    
+    <div class="product-grid">
+        <div class="product">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6r88xcXrvaYaQafHT7VvGEDQTXKlep9j9c0nBxUqQTg&s"
+                 alt="tally">
+            <h3>Tally Support</h3>
+        </div>
+        <div class="product">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlGXV9Q0vXx96560oLugRdOrUp7FNFpgBnwBTE-7RXYg&s"
+                 alt="Antivirus">
+            <h3>Antivirus</h3>
+        </div>        
+        
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=400"
+                 alt="Laptop">
+            <h3>Laptops</h3>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1587202372634-32705e3bf49c?w=400"
+                 alt="Desktop">
+            <h3>Desktops</h3>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=400"
+                 alt="Monitor">
+            <h3>Monitors</h3>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=400"
+                 alt="Keyboard">
+            <h3>Keyboards</h3>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1527814050087-3793815479db?w=400"
+                 alt="Mouse">
+            <h3>Mouse</h3>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400"
+                 alt="Headphones">
+            <h3>Headphones</h3>
+        </div>
+
+    </div>
+</section >
+<!-- Team section -->
+<section style="font-size: x-large;">
+    <hr style="border:2px solid #111;">
+    Team section:
+    For info
+    <hr style="border:2px solid #111;">
+</section>
+
+
+<!-- CONTACT US SECTION -->
+
+<section class="contact" id="contact">
+
+    <div class="contact-card">
+
+        <h3>Visit or reach us</h3>
+        <p>
+            Mon to Sat, 10:30 AM to 6:30 PM
+        </p>
+
+        <p>7 Jaimal Singh Market, Near Minerva Cinema,<br>
+            Sanganeri Gate, Jaipur 302001
+        </p>
+
+        <p>
+            soni.htc@gmail.com
+            <button id="copyic" class="copyic" onclick="copyCode()"><i class="fa-regular fa-copy"></i></button>
             
-            
-            
-            
-            </select>
+        </p>
+
+        
+
+                <a href="https://www.google.com/maps/search/?api=1&query=7+Jaimal+Singh+Market+Jaipur+302001"
+           target="_blank" class="map-btn">
+            Open Google Maps
+        </a>
+
+        <div class="contact-buttons">
+
+            <a href="tel:+919414070435" class="call-btn">
+                Call Now
+            </a>
+
+            <a href="https://wa.me/919414070435"
+               target="_blank" class="whatsapp-btn">
+                WhatsApp
+            </a>
+
+            <a href="mailto:soni.htc@gmail.com"
+               class="email-btn">
+                Email
+            </a>
+
+        </div>
+
+
+
+    </div>
+    <div class="contact-card" id="contact-card"><p><br>Phone No:<br>
+            9414070435
+            <button id="copyic" class="copyic" onclick="copyCode()"><i class="fa-regular fa-copy"></i></button><br>8104189285 <button id="copyic" class="copyic" onclick="copyCode()"><i class="fa-regular fa-copy"></i></button><br>8104195749
+                <button id="copyic" class="copyic" onclick="copyCode()"><i class="fa-regular fa-copy"></i></button></p>
+        </p>
+
+        <p>
+            WhatsApp: +91 9414070435
+        </p></div>
+
+</section>
 
 
 
 
-            <input type="Submit">
 
-            
 
-        </form></pre>
+<footer>
+    <p>© 1999 Hitech Computer and Peripherals.
+       All Rights Reserved.</p>
+</footer>
 
-    </main>
+
 </body>
-
 </html>
